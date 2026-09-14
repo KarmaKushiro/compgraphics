@@ -1,0 +1,44 @@
+<layout>
+<start><x>0.0</x><y>0.0</y></start>
+<end><x>1.0</x><y>1.0</y></end>
+<active>1</active>
+
+	<layout>
+		<start><x>0.0</x><y>0.0</y></start>
+		<end><x>1.0</x><y>1.0</y></end>
+		<active>1</active>
+		<name>main</name>
+
+		<box>
+			<ivec2><x>0</x><y>0</y></ivec2>
+			<ivec2><x>960</x><y>540</y></ivec2>
+			<ivec3><x>30</x><y>30</y><z>30</z></ivec3>
+		</box>
+
+		<button>
+			<ivec2><x>380</x><y>230</y></ivec2>
+			<ivec2><x>580</x><y>310</y></ivec2>
+			<ivec3><x>200</x><y>100</y><z>0</z></ivec3>
+			<name>mainBtn</name>
+			<launchVisualizer>true</launchVisualizer>
+		</button>
+
+		<button>
+			<ivec2><x>380</x><y>320</y></ivec2>
+			<ivec2><x>580</x><y>400</y></ivec2>
+			<ivec3><x>0</x><y>100</y><z>200</z></ivec3>
+			<name>fileSelectBtn</name>
+			<openFileDialog>true</openFileDialog>
+		</button>
+
+	</layout>
+
+	<visualizer>
+		<colorFile>testSong.bmp</colorFile>
+		<bwFile>testSongBW.bmp</bwFile>
+		<numBars>64</numBars>
+		<resx>960</resx>
+		<resy>540</resy>
+	</visualizer>
+
+</layout>

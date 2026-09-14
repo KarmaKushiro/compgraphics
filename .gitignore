@@ -1,0 +1,12 @@
+# Executables
+matrixTests
+a.out
+
+# Compiled objects
+*.o
+*.out
+
+# XML and textfiles
+# XML_files
+# *.xml
+# *.txt

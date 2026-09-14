@@ -1,0 +1,9 @@
+<layout>
+    <start><x>0.0</x><y>0.0</y></start>
+    <end><x>1.0</x><y>1.0</y></end>
+    <active>1</active>
+    <point>
+        <ivec2><x>7</x><y>8</y></ivec2>
+        <ivec3><x>128</x><y>128</y><z>128</z></ivec3>
+    </point>
+</layout>
